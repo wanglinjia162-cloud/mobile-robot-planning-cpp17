@@ -1,0 +1,58 @@
+{
+  "global_planning": {
+    "overall": {
+      "total_trials": 30,
+      "astar_mean_ms": 2.359,
+      "dijkstra_mean_ms": 11.413,
+      "speedup_ratio": 4.84,
+      "astar_mean_nodes": 309.2,
+      "dijkstra_mean_nodes": 1805.3,
+      "node_reduction_pct": 82.87,
+      "max_optimality_diff_m": 0.0
+    },
+    "per_map": {
+      "corridor_40x40": {
+        "trials": 10,
+        "mean_path_length_m": 6.782,
+        "astar_mean_ms": 1.546,
+        "dijkstra_mean_ms": 3.973,
+        "speedup_ratio": 2.57,
+        "astar_mean_nodes": 181.9,
+        "dijkstra_mean_nodes": 706.6,
+        "node_reduction_pct": 74.26
+      },
+      "warehouse_60x60": {
+        "trials": 10,
+        "mean_path_length_m": 8.558,
+        "astar_mean_ms": 1.589,
+        "dijkstra_mean_ms": 11.061,
+        "speedup_ratio": 6.96,
+        "astar_mean_nodes": 214.9,
+        "dijkstra_mean_nodes": 1521.5,
+        "node_reduction_pct": 85.88
+      },
+      "cluttered_80x80": {
+        "trials": 10,
+        "mean_path_length_m": 13.111,
+        "astar_mean_ms": 3.942,
+        "dijkstra_mean_ms": 19.206,
+        "speedup_ratio": 4.87,
+        "astar_mean_nodes": 530.9,
+        "dijkstra_mean_nodes": 3187.9,
+        "node_reduction_pct": 83.35
+      }
+    }
+  },
+  "dwa_dynamic_avoidance": {
+    "episodes": 20,
+    "dynamic_obstacles_per_episode": 3,
+    "success_count": 18,
+    "success_rate_pct": 90.0,
+    "collision_free_count": 20,
+    "collision_free_rate_pct": 100.0,
+    "mean_cross_track_error_m": 0.203,
+    "mean_max_deviation_m": 0.419,
+    "dwa_mean_step_ms": 8.3,
+    "dwa_control_freq_hz": 120.5
+  }
+}

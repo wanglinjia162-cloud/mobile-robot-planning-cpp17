@@ -1,0 +1,16 @@
+{
+  "trials": 30,
+  "max_path_diff_cpp_vs_python_m": 0.000000,
+  "python_astar_mean_ms": 2.0917,
+  "cpp17_astar_mean_ms": 0.0716,
+  "astar_cpp_vs_python_speedup": 29.23,
+  "python_dijkstra_mean_ms": 8.6783,
+  "cpp17_dijkstra_mean_ms": 0.2308,
+  "dijkstra_cpp_vs_python_speedup": 37.61,
+  "cpp17_astar_vs_dijkstra_speedup": 3.22,
+  "python_dwa_mean_step_ms": 7.1633,
+  "cpp17_dwa_mean_step_ms": 1.6310,
+  "dwa_cpp_vs_python_speedup": 4.39,
+  "cpp17_dwa_control_freq_hz": 613.1,
+  "checksum": 245.2200
+}

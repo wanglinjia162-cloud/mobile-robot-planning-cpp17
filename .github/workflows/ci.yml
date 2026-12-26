@@ -1,0 +1,28 @@
+name: ROS Nav Python & C++17 CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pytest pytest-cov
+      - run: pytest -v --cov=kinematics --cov=planners test_navigation.py
+
+  cpp17-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build & test C++17 planner core
+        run: |
+          cmake -S cpp -B cpp/build -DCMAKE_BUILD_TYPE=Release
+          cmake --build cpp/build
+          ctest --test-dir cpp/build --output-on-failure
