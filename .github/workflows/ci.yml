@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install numpy pytest pytest-cov
-      - run: pytest -v --cov=kinematics --cov=planners test_navigation.py
+      - run: pytest -v --cov=kinematics --cov=planners --cov=sensor_fusion_and_mocap --cov=teleop_qc test_navigation.py test_perception_and_qc.py
 
   cpp17-tests:
     runs-on: ubuntu-latest

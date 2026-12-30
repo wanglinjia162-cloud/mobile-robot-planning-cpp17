@@ -1,0 +1,19 @@
+{
+  "mocap_one_euro_21kpts": {
+    "raw_rmse_mm": 4.013,
+    "filtered_rmse_mm": 2.879,
+    "rmse_reduction_pct": 28.27
+  },
+  "imu_quaternion_fusion_10s": {
+    "gyro_only_rmse_deg": 17.927,
+    "complementary_fused_rmse_deg": 0.784,
+    "drift_reduction_pct": 95.63
+  },
+  "depth_camera_1500mm": {
+    "fill_rate_pct": 99.22,
+    "mean_depth_mm": 1501.781,
+    "abs_err_mm": 1.781,
+    "rel_err_pct": 0.119,
+    "plane_rms_mm": 2.422
+  }
+}
